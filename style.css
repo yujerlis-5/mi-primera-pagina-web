@@ -1,0 +1,21 @@
+body{
+    background-color: #d4a6ff;
+}
+#datPer{
+    background-color: rgb(174, 101, 243);
+    border-radius: 2rem;
+    padding: 2%;
+}
+#perAcademic{
+    background-color: blueviolet;
+    border-radius: 2rem;
+    padding: 2%;
+}
+#perlab{
+    background-color: #5f02b6;
+    border-radius: 2rem;
+    padding: 2%;
+}
+.Encabezado{
+    background-color: #aa64ec;
+}

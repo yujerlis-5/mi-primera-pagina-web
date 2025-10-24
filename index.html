@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiPrimera Pagina Web</title>
+     <style type="text/css">
+        *{
+            padding: 0px;
+            margin: 0px;
+        }
+
+       #header{
+        margin: auto;
+        width: 500px;
+        font-family: Arial, Helvetica, sans-serif;
+       } 
+       ul, ol {
+        list-style: none;
+       }
+       .nav li a {
+        background-color: #000;
+        color: #fff;
+        text-decoration: none;
+        padding: 10px 15px;
+        display: block;
+       }
+       .nav li a:hover {
+        background-color: #434343;
+       }
+       .nav > li {
+        float: left;
+       }
+       .nav li ul {
+        display: none;
+        position: absolute;
+        min-width: 140px;
+       }
+       .nav li:hover > ul {
+        display: block;
+       }
+       .nav li ul li {
+        position: relative;
+       }
+       .nav li ul li ul {
+        right: -140px;
+        top: 0px;
+       }
+
+    </style>
+</head>
+<body>
+    
+    <div id="header">
+
+        <ul class="nav">
+            <li><a href="">Inicio</a></li>
+
+            <li><a href="">servicio</a>
+                 <ul>
+                    <li><a href="">submenu 1</a></li>
+                    <li><a href="">submenu 2</a></li>
+                    <li><a href="">submenu 3</a></li>
+                    <li><a href="">submenu 4</a>
+                         <ul>
+                            <li><a href="">submenu 1</a></li>
+                            <li><a href="">submenu 2</a></li>
+                            <li><a href="">submenu 3</a></li>
+                            <li><a href="">submenu 4</a></li>
+                         </ul>
+                    </li>
+                 </ul>
+            </li>
+
+            <li><a href="">acerca de</a>
+                 <ul>
+                    <li><a href="">submenu 1</a></li>
+                    <li><a href="">submenu 2</a></li>
+                    <li><a href="">submenu 3</a></li>
+                    <li><a href="">submenu 4</a></li>
+                 </ul>
+            </li>
+
+            <li><a href="">telefono</a></li>
+        </ul> 
+        
+    </div> 
+    
+</body>
+    <link rel="stylesheet" type="text/css" href="style.css" > 
+    <link rel="stylesheet" type="text/css" href="hola.css" > 
+</head>
+<body>
+    
+    
+    <section id="datPer">
+        <h1 class="encabezado">datos personnales</h1>
+        <b>datos personales</b>
+    <br>
+    <b>mi nombre es </b><p>Yujerliss leandry Pavón Gutiérrez</p>
+    <b>mi edad</b><p>mi edad es de 16 años</p>
+     <b>mis aficiones son</b><p>Baile dibujo </p>
+     </section>
+     <section id="perAcademic">
+        <h2 class="encabezado"> mi perfil academico</h2>
+        <b>mi perfil academico</b>
+        <h1></h1>
+     <br>
+     <b>nombre de la escuela donde estudias</b> <p> el paraiso de manuela beltran</p>
+     <b>enque nivel de grado vas</b><p>en grado noveno</p>
+     <b>cuales son tus materia favoritas</b><p>biología</p>
+     </section>
+     <sectictin id="perLaboral">
+        <h3 class="encabezado">perfil laboral</h3>
+        perfil laboral
+     <br>
+     <b>experiencia laboral <p>micro empresa alimenticia</p>
+     </section>
+    
+</body>
+</html>
